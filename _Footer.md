@@ -1,1 +1,0 @@
-ayyy qqq adamım
