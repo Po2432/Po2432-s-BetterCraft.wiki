@@ -5,3 +5,7 @@ Currently there are two types of pets:
 Ender Dragon (Giant, Tiers 1-3) 
 
 Dirt (Tiers 1-2)
+
+# Recipes
+
+Coming Soon!
