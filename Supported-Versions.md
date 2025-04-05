@@ -2,7 +2,7 @@
 
 * Forge-1.20.1✅
 * NeoForge-1.20.1✅
-* NeoForge-1.21.4 ✅(NOT MADE JUST PLANNED)
+* NeoForge-1.21.1 ✅(NOT MADE JUST PLANNED)
 * Fabric-1.20.1⚠️(NOT MADE JUST PLANNED)
 
 ## Forge-1.20.1
@@ -20,7 +20,7 @@
 * New Features✅
 * Translations✅
 
-## NeoForge-1.21.4
+## NeoForge-1.21.1
 
 **NOT MADE JUST PLANNED**
 * Bug Fixes✅
