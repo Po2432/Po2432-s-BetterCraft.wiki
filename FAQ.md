@@ -1,3 +1,5 @@
-### What Can I Do With This Mod ?
+Here you can find all frequently asked questions.
 
-Visit [this page](https://github.com/Po2432/Po2432-s-BetterCraft/wiki/License) for more info.
+## What Can I Do With This Mod ?
+
+Visit [this page](https://github.com/Po2432/Po2432-s-BetterCraft/wiki/License) for more info about license.
