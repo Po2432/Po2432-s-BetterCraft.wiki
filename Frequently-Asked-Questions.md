@@ -6,3 +6,5 @@ Visit [this page](https://github.com/Po2432/Po2432-s-BetterCraft/wiki/License) f
 ### I Found A Bug !
 
 You should open a issue on GitHub.
+
+### Translation İnfo
