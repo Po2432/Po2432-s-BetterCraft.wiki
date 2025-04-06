@@ -8,3 +8,5 @@ Visit [this page](https://github.com/Po2432/Po2432-s-BetterCraft/wiki/License) f
 You should open a issue on GitHub.
 
 ### Translation İnfo
+
+Visit [this page](https://github.com/Po2432/Po2432-s-BetterCraft/wiki/Translation-%C4%B0nfo) for more info.
