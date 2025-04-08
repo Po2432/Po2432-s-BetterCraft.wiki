@@ -5,4 +5,5 @@
 * You MAY NOT redistribute this mod fully or partially.❌
 * You MAY do a video about the mod but appropriate credit is REQUIRED. (You need to tell that the mod is made by Po2432, is on Curseforge and they can find link in the description. You need to leave link of this page to video description. You can share videos ONLY ON YOUTUBE NO İNSTAGRAM OR TWİTCH. PLATFORMS FREQUENTLY CHECKED)✅
 
-Any content that doesn't match these criteria will be **REPORTED**.
+
+Any content that doesn't match these criteria will be **REPORTED**. You can report content that doesn’t match these criteria by filling our form.
